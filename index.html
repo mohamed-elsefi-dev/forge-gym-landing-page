@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فورج جيم | صالة رياضية - صفحة هبوط</title>
+<meta name="description" content="نموذج صفحة هبوط لصالة رياضية: اشتراكات، مدربين، جدول حصص وأسئلة شائعة.">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0c0d10;--card:#16181d;--ink:#f4f1ec;--mut:#9aa0aa;--or:#ff6a1a;--or2:#ffb347;--line:#262a31}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:'Cairo','Segoe UI',Tahoma,sans-serif;font-size:17px;line-height:1.8;overflow-x:hidden}
+a{color:inherit;text-decoration:none}.wrap{width:min(1100px,100% - 44px);margin-inline:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(12,13,16,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font-weight:900;font-size:24px;letter-spacing:.5px}.logo b{color:var(--or)}
+nav ul{display:flex;gap:30px;list-style:none;color:var(--mut);font-weight:600;font-size:15.5px}nav a:hover{color:var(--or)}
+.btn{display:inline-flex;align-items:center;justify-content:center;height:52px;padding:0 32px;border-radius:12px;background:linear-gradient(135deg,var(--or),var(--or2));color:#1a0d02;font:800 17px 'Cairo';border:0;cursor:pointer;transition:.45s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 16px 34px -14px rgba(255,106,26,.8)}.btn.o{background:transparent;color:var(--ink);border:1.5px solid #3a3f48}.btn.o:hover{border-color:var(--or);box-shadow:none}
+.hero{padding:100px 0 80px;background:radial-gradient(700px 440px at 85% 15%,rgba(255,106,26,.22),transparent 70%),radial-gradient(500px 360px at 5% 90%,rgba(255,179,71,.1),transparent 70%)}
+.hero .g{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+.tag{display:inline-block;border:1px solid #3a2a1c;background:#1d140d;color:var(--or2);font-weight:700;border-radius:999px;padding:3px 16px;font-size:14.5px;margin-bottom:20px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.25;font-weight:900;margin-bottom:18px}h1 em{font-style:normal;color:var(--or)}
+.hero p{color:var(--mut);font-size:19px;max-width:520px;margin-bottom:30px}.cta{display:flex;gap:14px;flex-wrap:wrap}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:42px;max-width:520px}.stats div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}.stats b{font-size:28px;color:var(--or);display:block;line-height:1.3}.stats span{color:var(--mut);font-size:14px}
+.ring{display:grid;place-items:center}.ring svg{width:min(340px,82%)}.ring .rot{transform-origin:100px 100px;animation:sp 40s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}
+section{padding:90px 0}.eb{color:var(--or);font-weight:700;font-size:15px}h2{font-size:clamp(28px,4vw,40px);font-weight:900;margin:4px 0 38px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.c{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;transition:.5s}.c:hover{transform:translateY(-6px);border-color:#4a2f1b;box-shadow:0 24px 40px -26px rgba(255,106,26,.5)}
+.c .n{font-size:38px;font-weight:900;color:var(--or);line-height:1.2}.c h3{font-size:20px;margin:6px 0}.c p{color:var(--mut);font-size:15.5px}
+.plan.hot{border-color:var(--or);background:linear-gradient(180deg,#1d140d,var(--card))}
+.price{font-size:40px;font-weight:900;margin:8px 0}.price small{font-size:15px;color:var(--mut);font-weight:600}
+.plan ul{list-style:none;margin:14px 0 22px;color:var(--mut);font-size:15.5px}.plan li:before{content:"✓";color:var(--or);margin-inline-end:8px;font-weight:800}
+.plan .btn{width:100%;height:48px}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:18px;overflow:hidden;border:1px solid var(--line)}
+th,td{padding:14px 16px;text-align:center;border-bottom:1px solid var(--line);font-size:15.5px}th{color:var(--or2);font-weight:700;background:#121418}td:first-child,th:first-child{text-align:right;font-weight:700}tr:last-child td{border-bottom:0}
+.tr .av{width:76px;height:76px;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--or2));display:grid;place-items:center;color:#1a0d02;font-size:30px;font-weight:900;margin-bottom:12px}
+.faq{max-width:760px;margin:auto;display:grid;gap:12px}
+details{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:0 22px}details[open]{border-color:var(--or)}
+summary{cursor:pointer;list-style:none;padding:16px 0;font-weight:700;display:flex;justify-content:space-between}summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--or);font-size:22px}details[open] summary:after{content:"−"}details p{color:var(--mut);padding-bottom:16px}
+.cta2{background:linear-gradient(135deg,var(--or),var(--or2));color:#1a0d02;border-radius:28px;padding:56px 30px;text-align:center}
+.cta2 h2{margin:0 0 8px}.cta2 p{opacity:.85;margin-bottom:22px;font-weight:600}.cta2 .btn{background:#0c0d10;color:var(--ink)}
+footer{text-align:center;color:var(--mut);font-size:13.5px;padding:26px}
+@media(max-width:860px){nav ul{display:none}.hero .g,.grid3{grid-template-columns:1fr}.ring{order:-1}section{padding:66px 0}.hero{padding-top:56px}.stats{grid-template-columns:repeat(3,1fr)}table{font-size:13px}th,td{padding:10px 6px;font-size:13.5px}}
+</style></head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#">FORGE<b>.</b>GYM</a><nav><ul><li><a href="#plans">الاشتراكات</a></li><li><a href="#sch">الجدول</a></li><li><a href="#coach">المدربين</a></li><li><a href="#faq">أسئلة شائعة</a></li></ul></nav><a class="btn" style="height:42px;padding:0 22px;font-size:15px" href="#join">جرّب حصة مجانية</a></div></header>
+<section class="hero"><div class="wrap g"><div><span class="tag">صالة رياضية متكاملة</span>
+<h1>جسم أحلامك<br>يبدأ من <em>هنا</em></h1>
+<p>أجهزة حديثة، مدربين معتمدين، وبرنامج مكتوب ليك إنت مش لحد تاني. ابدأ بحصة تجريبية من غير التزام.</p>
+<div class="cta"><a class="btn" href="#join">احجز حصة مجانية</a><a class="btn o" href="#plans">شوف الاشتراكات</a></div>
+<div class="stats"><div><b>+٥٠٠</b><span>عضو نشط</span></div><div><b>١٢</b><span>مدرب</span></div><div><b>٢٤/٧</b><span>مفتوح</span></div></div></div>
+<div class="ring"><svg viewBox="0 0 200 200" fill="none"><g class="rot"><circle cx="100" cy="100" r="90" stroke="#262a31" stroke-width="2"/><circle cx="100" cy="100" r="90" stroke="#ff6a1a" stroke-width="4" stroke-dasharray="140 430" stroke-linecap="round"/><circle cx="100" cy="100" r="62" stroke="#262a31" stroke-width="2"/><circle cx="100" cy="100" r="62" stroke="#ffb347" stroke-width="4" stroke-dasharray="90 300" stroke-linecap="round"/></g><g fill="#ff6a1a"><rect x="58" y="94" width="84" height="12" rx="4"/><rect x="44" y="78" width="14" height="44" rx="4"/><rect x="142" y="78" width="14" height="44" rx="4"/><rect x="32" y="86" width="12" height="28" rx="3" fill="#ffb347"/><rect x="156" y="86" width="12" height="28" rx="3" fill="#ffb347"/></g></svg></div></div></section>
+<section><div class="wrap"><span class="eb">ليه فورج</span><h2>مش مجرد أجهزة</h2><div class="grid3">
+<div class="c"><div class="n">٠١</div><h3>برنامج شخصي</h3><p>تقييم أول أسبوع وخطة تمرين وتغذية على قد هدفك: تخسيس، تضخيم أو لياقة.</p></div>
+<div class="c"><div class="n">٠٢</div><h3>مدربين معتمدين</h3><p>مدرب جنبك في التمرين بيصحح الأداء ويحميك من الإصابة.</p></div>
+<div class="c"><div class="n">٠٣</div><h3>متابعة شهرية</h3><p>قياس الوزن والنسب كل شهر عشان تشوف تقدمك بالأرقام.</p></div></div></div></section>
+<section id="plans" style="background:#101216"><div class="wrap"><span class="eb">الاشتراكات</span><h2>اختار اللي يناسبك</h2><div class="grid3">
+<div class="c plan"><h3>شهري</h3><div class="price">٤٠٠ <small>ج / شهر</small></div><ul><li>دخول مفتوح</li><li>تقييم جسم</li><li>برنامج تمرين</li></ul><a class="btn o" href="#join">اشترك</a></div>
+<div class="c plan hot"><h3>٣ شهور &nbsp;<span class="tag" style="margin:0;padding:0 10px;font-size:12.5px">الأكثر طلبا</span></h3><div class="price">١٠٠٠ <small>ج / ٣ شهور</small></div><ul><li>كل مميزات الشهري</li><li>جلستين مع مدرب</li><li>خطة تغذية</li></ul><a class="btn" href="#join">اشترك</a></div>
+<div class="c plan"><h3>سنوي</h3><div class="price">٣٣٠٠ <small>ج / سنة</small></div><ul><li>كل مميزات ٣ شهور</li><li>فريز ٣٠ يوم</li><li>حصص مجموعات مفتوحة</li></ul><a class="btn o" href="#join">اشترك</a></div></div></div></section>
+<section id="sch"><div class="wrap"><span class="eb">الجدول</span><h2>حصص المجموعات</h2><table><tr><th>الحصة</th><th>السبت</th><th>الإثنين</th><th>الأربعاء</th></tr><tr><td>كروس فيت</td><td>٧ م</td><td>٨ م</td><td>٧ م</td></tr><tr><td>يوجا</td><td>١٠ ص</td><td>-</td><td>١٠ ص</td></tr><tr><td>كارديو HIIT</td><td>٦ م</td><td>٦ م</td><td>٩ م</td></tr><tr><td>ملاكمة لياقة</td><td>-</td><td>٩ م</td><td>٨ م</td></tr></table></div></section>
+<section id="coach" style="background:#101216"><div class="wrap"><span class="eb">المدربين</span><h2>فريق بيفرق معاك</h2><div class="grid3 tr">
+<div class="c"><div class="av">ك</div><h3>كابتن كريم</h3><p>مدرب تضخيم وقوة، ٨ سنين خبرة</p></div>
+<div class="c"><div class="av">ن</div><h3>كابتن نادين</h3><p>لياقة وتخسيس ويوجا</p></div>
+<div class="c"><div class="av">ي</div><h3>كابتن يوسف</h3><p>كروس فيت وملاكمة</p></div></div></div></section>
+<section id="faq"><div class="wrap"><span class="eb">أسئلة</span><h2>اللي بيسألوه الناس</h2><div class="faq">
+<details><summary>أنا مبتدئ، ينفع؟</summary><p>طبعا، البرنامج بيبدأ بتقييم وبيتدرج معاك والمدرب جنبك.</p></details>
+<details><summary>في حصة تجريبية؟</summary><p>أيوه، أول حصة مجانية من غير أي التزام.</p></details>
+<details><summary>ينفع أجمد الاشتراك؟</summary><p>الاشتراك السنوي فيه فريز ٣٠ يوم.</p></details></div></div></section>
+<section id="join" style="padding-top:20px"><div class="wrap"><div class="cta2"><h2>أول حصة علينا</h2><p>سيب رقمك ومدرب هيكلمك يحدد معاك الميعاد.</p><a class="btn" href="#">احجز دلوقتي</a></div></div></section>
+<footer>نموذج صفحة هبوط من تصميم محمد الصيفي · بيانات تجريبية</footer>
+</body></html>
